@@ -1,0 +1,4 @@
+- [x] Employer job description and eligibility criteria verified
+- [x] Candidate shortlist and assessment links distributed
+- [ ] Technical and HR interview panels scheduled
+- [ ] Selected candidate offer letters logged and confirmed
